@@ -1,0 +1,149 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1308,577.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ueab:ExcelApplicationCard DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="452,441" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" WorkbookPath="C:\Users\mmahg\Downloads\rpa-uipath\UiPath_Invoice_Practice-81313ab7.xlsx">
+      <ueab:ExcelApplicationCard.Body>
+        <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+          </ActivityAction.Argument>
+              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,221" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="sd:DataTable" Name="dt_Invoices" />
+              <Variable x:TypeArguments="sd:DataTable" Name="dt_Results" />
+              <Variable x:TypeArguments="scg:IEnumerable(x:String)" Name="sheetNames" />
+              <Variable x:TypeArguments="x:Int32" Name="totalRows" />
+              <Variable x:TypeArguments="x:Int32" Name="approvedCount" />
+              <Variable x:TypeArguments="x:Int32" Name="reviewCount" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ueab:ReadRangeX SaveTo="[dt_Invoices]" DisplayName="Read invoice rows" sap:VirtualizedContainerService.HintSize="416,161" sap2010:WorkflowViewState.IdRef="ReadRangeX_1" HasHeaders="True" VisibleOnly="False" Range="[Excel.Sheet(&quot;Invoices&quot;)]" />
+            <ui:ExcelGetWorkbookSheets DisplayName="Get workbook sheets" sap:VirtualizedContainerService.HintSize="416,161" sap2010:WorkflowViewState.IdRef="ExcelGetWorkbookSheets_1" Sheets="[sheetNames]" />
+            <If DisplayName="Check Results sheet" sap:VirtualizedContainerService.HintSize="416,350" sap2010:WorkflowViewState.IdRef="If_1">
+              <If.Condition>
+                <InArgument x:TypeArguments="x:Boolean">
+                  <VisualBasicValue x:TypeArguments="x:Boolean" ExpressionText="sheetNames.Contains(&quot;Results&quot;)" />
+                </InArgument>
+              </If.Condition>
+              <If.Then>
+                <Sequence DisplayName="Clear existing Results" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <ueab:ClearRangeX DisplayName="Clear Results sheet" sap:VirtualizedContainerService.HintSize="416,161" sap2010:WorkflowViewState.IdRef="ClearRangeX_1" TargetRange="[Excel.Sheet(&quot;Results&quot;)]" HasHeaders="False" />
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Create Results sheet" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <ueab:InsertSheetX DisplayName="Create Results sheet" sap:VirtualizedContainerService.HintSize="416,161" sap2010:WorkflowViewState.IdRef="InsertSheetX_1" Workbook="[Excel]" Name="[&quot;Results&quot;]" />
+                </Sequence>
+              </If.Else>
+            </If>
+            <ui:InvokeCode DisplayName="Process invoice rules" sap:VirtualizedContainerService.HintSize="416,161" sap2010:WorkflowViewState.IdRef="InvokeCode_1" Language="VBNet" Code="results = New System.Data.DataTable()&#xA;results.Columns.Add(&quot;Supplier&quot;, GetType(String))&#xA;results.Columns.Add(&quot;InvoiceNumber&quot;, GetType(String))&#xA;results.Columns.Add(&quot;InvoiceDate&quot;, GetType(Object))&#xA;results.Columns.Add(&quot;Amount&quot;, GetType(Double))&#xA;results.Columns.Add(&quot;Status&quot;, GetType(String))&#xA;results.Columns.Add(&quot;Reason&quot;, GetType(String))&#xA;&#xA;For Each row As System.Data.DataRow In invoices.Rows&#xA;  totalRows += 1&#xA;  Dim supplier As String = If(row.IsNull(&quot;Supplier&quot;), String.Empty, row(&quot;Supplier&quot;).ToString().Trim())&#xA;  Dim invoiceNumber As String = If(row.IsNull(&quot;InvoiceNumber&quot;), String.Empty, row(&quot;InvoiceNumber&quot;).ToString().Trim())&#xA;  Dim invoiceDateValue As Object&#xA;  If row.IsNull(&quot;InvoiceDate&quot;) Then&#xA;    invoiceDateValue = DBNull.Value&#xA;  Else&#xA;    invoiceDateValue = row(&quot;InvoiceDate&quot;)&#xA;  End If&#xA;  Dim amount As Double = 0&#xA;  Dim amountValid As Boolean = False&#xA;  Dim amountValue As Object&#xA;  If Not row.IsNull(&quot;Amount&quot;) Then&#xA;    Dim rawAmount As String = row(&quot;Amount&quot;).ToString().Trim()&#xA;    amountValid = Double.TryParse(rawAmount, System.Globalization.NumberStyles.Any, System.Globalization.CultureInfo.InvariantCulture, amount)&#xA;    If Not amountValid Then&#xA;      amountValid = Double.TryParse(rawAmount, System.Globalization.NumberStyles.Any, System.Globalization.CultureInfo.CurrentCulture, amount)&#xA;    End If&#xA;  End If&#xA;&#xA;  Dim reasons As New System.Collections.Generic.List(Of String)()&#xA;  If Not String.Equals(supplier, &quot;Demo Office Supply&quot;, StringComparison.OrdinalIgnoreCase) AndAlso Not String.Equals(supplier, &quot;Demo Packaging&quot;, StringComparison.OrdinalIgnoreCase) Then&#xA;    reasons.Add(&quot;Supplier is not approved&quot;)&#xA;  End If&#xA;  If String.IsNullOrWhiteSpace(invoiceNumber) Then&#xA;    reasons.Add(&quot;InvoiceNumber is empty&quot;)&#xA;  End If&#xA;  If Not amountValid Then&#xA;    reasons.Add(&quot;Amount is missing or invalid&quot;)&#xA;  ElseIf amount &gt; 5000 Then&#xA;    reasons.Add(&quot;Amount is greater than 5000&quot;)&#xA;  End If&#xA;&#xA;  Dim status As String = If(reasons.Count = 0, &quot;Approved&quot;, &quot;Review&quot;)&#xA;  If status = &quot;Approved&quot; Then&#xA;    approvedCount += 1&#xA;  Else&#xA;    reviewCount += 1&#xA;  End If&#xA;&#xA;  If amountValid Then&#xA;    amountValue = amount&#xA;  Else&#xA;    amountValue = DBNull.Value&#xA;  End If&#xA;  results.Rows.Add(supplier, invoiceNumber, invoiceDateValue, amountValue, status, String.Join(&quot;; &quot;, reasons))&#xA;Next"><ui:InvokeCode.Arguments>
+              <scg:Dictionary x:TypeArguments="x:String, Argument">
+                <InArgument x:TypeArguments="sd:DataTable" x:Key="invoices">[dt_Invoices]</InArgument>
+                <OutArgument x:TypeArguments="sd:DataTable" x:Key="results">[dt_Results]</OutArgument>
+                <OutArgument x:TypeArguments="x:Int32" x:Key="totalRows">[totalRows]</OutArgument>
+                <OutArgument x:TypeArguments="x:Int32" x:Key="approvedCount">[approvedCount]</OutArgument>
+                <OutArgument x:TypeArguments="x:Int32" x:Key="reviewCount">[reviewCount]</OutArgument>
+              </scg:Dictionary>
+            </ui:InvokeCode.Arguments></ui:InvokeCode>
+            <ueab:WriteRangeX DisplayName="Write invoice results" sap:VirtualizedContainerService.HintSize="416,161" sap2010:WorkflowViewState.IdRef="WriteRangeX_1" Source="[dt_Results]" Destination="[Excel.Sheet(&quot;Results&quot;)]" Append="False" ExcludeHeaders="False" IgnoreEmptySource="False" />
+            <ui:LogMessage DisplayName="Log processing summary" sap:VirtualizedContainerService.HintSize="416,161" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info">
+              <ui:LogMessage.Message>
+                <InArgument x:TypeArguments="x:Object">
+                  <VisualBasicValue x:TypeArguments="x:Object" ExpressionText="$&quot;Processed {totalRows} invoice rows. Approved: {approvedCount}. Review: {reviewCount}.&quot;" />
+                </InArgument>
+              </ui:LogMessage.Message>
+            </ui:LogMessage>
+          </Sequence>
+        </ActivityAction>
+      </ueab:ExcelApplicationCard.Body>
+    </ueab:ExcelApplicationCard>
+  </Sequence>
+</Activity>

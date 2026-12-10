@@ -1,0 +1,6 @@
+{
+  "Name": "InvoiceProcessingBot",
+  "ProjectType": "Process",
+  "Description": "InvoiceProcessingBot",
+  "MainFile": "Main.xaml"
+}
